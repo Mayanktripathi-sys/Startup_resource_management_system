@@ -22,6 +22,12 @@ SDGs: SDG 8 (Decent Work and Economic Growth), SDG 9 (Industry, Innovation and I
 | 4 | Structures, nested structure, union, enum, typedef |
 | 5 | Dynamic memory, text and binary file handling |
 
+## Files
+- `srms.c` - the program
+- `run1_input.txt`, `run1_output.txt` - test session 1 (fresh start)
+- `run2_input.txt`, `run2_output.txt` - test session 2 (reloads the saved data)
+- `0261CSDS329_DCSE0151_Final_Report_III_with_AI_Declaration.pdf` - the final report
+
 ## Build and run
 ```
 gcc -Wall -Wextra -o srms srms.c
@@ -30,12 +36,9 @@ gcc -Wall -Wextra -o srms srms.c
 Menu: 1 Add, 2 Allocate, 3 Display, 4 View record, 5 Save, 6 Exit (saves and exits).
 
 ## Sample tests
-`tests/` has two sessions. Run 1 starts fresh; run 2 must be run after run 1 because it reloads the saved data.
+Run session 1 first, then session 2, because session 2 reloads the data saved by session 1.
 ```
-./srms < tests/run1_input.txt
-./srms < tests/run2_input.txt
+./srms < run1_input.txt
+./srms < run2_input.txt
 ```
-Expected outputs are in `tests/run1_output.txt` and `tests/run2_output.txt`.
-
-## Report
-The final PBL report (with the GenAI declaration) is in `report/`.
+The expected outputs are in `run1_output.txt` and `run2_output.txt`.
