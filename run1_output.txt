@@ -1,0 +1,49 @@
+No saved data. Starting fresh.
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Name, quantity, unit cost: Category (0 Hardware, 1 Software, 2 Supplies): Warranty months / licence seats / pack size: Purchase date (day month year): Resource added.
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Name, quantity, unit cost: Category (0 Hardware, 1 Software, 2 Supplies): Warranty months / licence seats / pack size: Purchase date (day month year): Resource added.
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Store grown to 4 records.
+Name, quantity, unit cost: Category (0 Hardware, 1 Software, 2 Supplies): Warranty months / licence seats / pack size: Purchase date (day month year): Resource added.
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Resource name and quantity needed: Laptop: approved
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Resource name and quantity needed: Laptop: rejected, budget
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Resource name and quantity needed: Laptop: rejected, stock
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Resource name and quantity needed: Printer: not found
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Resource name and quantity needed: Pen: invalid quantity
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Name, quantity, unit cost: Invalid values. Not saved.
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Laptop qty 9 cost 30000 issued 1 Sufficient
+Licence qty 5 cost 2000 issued 0 Sufficient
+Pen qty 100 cost 10 issued 0 Sufficient
+Total units (recursion): 114
+Budget left: Rs 20000
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Invalid choice.
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Saved 3 records.
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Record number (1 to n): Record 3: Pen qty 100 cost 10 (file 200 bytes)
+
+1 Add 2 Allocate 3 Display 4 View record 5 Save 6 Exit
+Choice: Saved 3 records.
+Goodbye.
